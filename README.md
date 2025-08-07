@@ -1,4 +1,4 @@
-# Reasoning-AGENT
+# Reasoning-AGENT(RAG)
 RAG system with Agent is a good syatem for single step question answering. It means a simple Agent can dynamically choose between tools based on current
 state and perform a single pass operation through pipeline tools to generate response. A complex task may require breaking down a instruction into
 subtaska and perfrom sequentially. When performing sub taks sequentially we also need a buffer memory to keep track of the works. This powers is incorporated

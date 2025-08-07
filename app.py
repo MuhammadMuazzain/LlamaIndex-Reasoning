@@ -12,6 +12,7 @@ Settings.llm = Ollama(base_url=ollama_base_url,model='llama3',request_timeout=36
 Settings.embed_model = OllamaEmbedding(base_url=ollama_base_url, model_name='nomic-embed-text')
 
 def create_agent(uploaded_pdf,session_state):
+    # vector_tool, summary_tool = get_doc_tools(uploaded_pdf)
     vector_tool, summary_tool = get_doc_tools(uploaded_pdf)
     tools = [vector_tool, summary_tool]
     agent = agent_with_reasoning_loop(tools,Settings.llm)
